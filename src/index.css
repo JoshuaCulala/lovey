@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-blue: #B8D8F2;
+  --color-pastel-blue-soft: #DCECFB;
+  --color-pastel-blue-deep: #3C618A;
+  --color-ink: #2D4A6B;
+  --color-ink-dark: #213853;
+  --color-pastel-pink: #F7D4E0;
+  --color-pastel-pink-soft: #FCEBF1;
+  --color-pastel-pink-accent: #C77492;
+  --color-pastel-pink-pill: #D98DA8;
+  --color-cream: #FFF9FB;
+  --color-cream-soft: #F3F8FD;
+
+  --font-script: "Lobster", "Pacifico", cursive;
+  --font-script-alt: "Pacifico", "Lobster", cursive;
+  --font-typewriter: "Courier Prime", "Special Elite", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+  background-color: #DCECFB;
+  font-family: var(--font-typewriter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dreamy pastel blue & light pink canvas backdrop */
+.pastel-canvas {
+  position: relative;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 16% 14%, rgba(255, 255, 255, 0.72) 0%, transparent 40%),
+    radial-gradient(circle at 86% 18%, rgba(247, 198, 217, 0.75) 0%, transparent 44%),
+    radial-gradient(circle at 14% 84%, rgba(173, 212, 245, 0.8) 0%, transparent 46%),
+    radial-gradient(circle at 84% 82%, rgba(249, 212, 226, 0.78) 0%, transparent 44%),
+    linear-gradient(145deg, #CBE3F7 0%, #E7E8F8 48%, #FADCE6 100%);
+}
+
+/* Subtle paper grain overlay using inline SVG turbulence */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+/* Soft floating pastel sparkle bokeh particles */
+.bokeh-dot {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.88) 0%, rgba(255, 232, 241, 0.35) 48%, transparent 74%);
+  animation: bokeh-float 7s ease-in-out infinite;
+}
+
+@keyframes bokeh-float {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.1);
+    opacity: 0.82;
+  }
+}
+
+/* Scalloped postage-stamp card wrapper (drop-shadow follows the masked silhouette) */
+.stamp-shadow {
+  filter:
+    drop-shadow(0 18px 34px rgba(45, 74, 107, 0.2))
+    drop-shadow(0 4px 10px rgba(199, 116, 146, 0.16));
+}
+
+/* Scalloped postage-stamp edges on all 4 sides using additive CSS mask strips */
+.postage-stamp-card {
+  --stamp-r: 9px;
+  --stamp-step: 22px;
+  position: relative;
+  width: 100%;
+  background-color: #FFF9FB;
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(220, 236, 251, 0.65), transparent 55%),
+    radial-gradient(circle at 86% 100%, rgba(252, 224, 234, 0.62), transparent 55%),
+    linear-gradient(180deg, #FFFFFF 0%, #FFF7FA 55%, #F5F9FE 100%);
+  /* Keep inner content clear of the scalloped cutouts */
+  padding: calc(var(--stamp-r) + 14px) calc(var(--stamp-r) + 16px) calc(var(--stamp-r) + 20px);
+
+  /* 4 thin perforated edge strips + 1 solid center rect, combined with default union (add) */
+  -webkit-mask-image:
+    radial-gradient(circle var(--stamp-r) at 50% 0%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 50% 100%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 0% 50%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 100% 50%, transparent 92%, black 98%),
+    linear-gradient(black, black);
+  -webkit-mask-size:
+    var(--stamp-step) calc(var(--stamp-r) + 2px),
+    var(--stamp-step) calc(var(--stamp-r) + 2px),
+    calc(var(--stamp-r) + 2px) var(--stamp-step),
+    calc(var(--stamp-r) + 2px) var(--stamp-step),
+    calc(100% - var(--stamp-r) * 2) calc(100% - var(--stamp-r) * 2);
+  -webkit-mask-position:
+    center top,
+    center bottom,
+    left center,
+    right center,
+    center center;
+  -webkit-mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y, no-repeat;
+  -webkit-mask-composite: source-over;
+
+  mask-image:
+    radial-gradient(circle var(--stamp-r) at 50% 0%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 50% 100%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 0% 50%, transparent 92%, black 98%),
+    radial-gradient(circle var(--stamp-r) at 100% 50%, transparent 92%, black 98%),
+    linear-gradient(black, black);
+  mask-size:
+    var(--stamp-step) calc(var(--stamp-r) + 2px),
+    var(--stamp-step) calc(var(--stamp-r) + 2px),
+    calc(var(--stamp-r) + 2px) var(--stamp-step),
+    calc(var(--stamp-r) + 2px) var(--stamp-step),
+    calc(100% - var(--stamp-r) * 2) calc(100% - var(--stamp-r) * 2);
+  mask-position:
+    center top,
+    center bottom,
+    left center,
+    right center,
+    center center;
+  mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y, no-repeat;
+  mask-composite: add;
+}
+
+/* Tactile paper grain inside the cream-pastel card */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='0.11'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 160px 160px;
+}
+
+/* Subtle vintage inner border frame */
+.vintage-inner-border {
+  border: 1.5px solid rgba(60, 97, 138, 0.2);
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.85), inset 0 0 0 4px rgba(217, 141, 168, 0.28);
+}
+
+/* Vinyl grooves (soft plum-slate sheen) */
+.vinyl-disc {
+  background:
+    radial-gradient(circle at center, #2D4A6B 0%, #2D4A6B 14%, transparent 14.5%),
+    repeating-radial-gradient(
+      circle at center,
+      #1D2939 0px,
+      #1D2939 2px,
+      #2A394D 2.5px,
+      #17212E 4px
+    );
+}
+
+.vinyl-spin {
+  animation: vinyl-rotate 5s linear infinite;
+}
+
+.vinyl-spin-paused {
+  animation: vinyl-rotate 5s linear infinite;
+  animation-play-state: paused;
+}
+
+@keyframes vinyl-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom subtle scrollbars for inner card lists */
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(60, 97, 138, 0.28);
+  border-radius: 9999px;
+}
+
+/* Typewriter blinking cursor */
+.typewriter-cursor {
+  display: inline-block;
+  width: 0.55ch;
+  height: 1.05em;
+  vertical-align: -0.15em;
+  background-color: #C77492;
+  margin-left: 2px;
+  animation: blink-cursor 0.85s steps(1, end) infinite;
+}
+
+@keyframes blink-cursor {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}

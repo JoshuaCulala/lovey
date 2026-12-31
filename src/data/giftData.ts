@@ -128,25 +128,13 @@ export const giftData: GiftData = {
         value: 'Being with you',
       },
     ],
-    soundtrackHeading: 'OUR TOP THREE SOUNDTRACK OF THE YEAR 2026',
+    soundtrackHeading: 'OUR SOUNDTRACK OF THE YEAR 2026',
     soundtracks: [
       {
         id: 'track-1',
         title: 'Libu-Libong Buwan (Wedding Version)',
         artist: 'Kyle Raphael',
         coverUrl: '/images/song-1.jpg',
-      },
-      {
-        id: 'track-2',
-        title: 'Tahanan',
-        artist: 'Adie',
-        coverUrl: '/images/song-2.jpg',
-      },
-      {
-        id: 'track-3',
-        title: 'Hangin',
-        artist: 'Yno',
-        coverUrl: '/images/song-3.jpg',
       },
     ],
   },

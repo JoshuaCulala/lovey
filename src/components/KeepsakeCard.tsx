@@ -32,7 +32,7 @@ export function KeepsakeCard({
 
         {/* Optional subtle "Back to Gifts" circular button */}
         {showBack && onBack && (
-          <div className="relative z-20 flex items-center justify-between mb-1 -mt-1">
+          <div className="relative z-20 flex items-center justify-start mb-1 -mt-1">
             <motion.button
               type="button"
               onClick={onBack}
@@ -48,9 +48,6 @@ export function KeepsakeCard({
                 Gifts
               </span>
             </motion.button>
-            <span className="font-[var(--font-typewriter)] text-[10px] uppercase tracking-[0.2em] text-[#C77492]/80 font-bold">
-              2027
-            </span>
           </div>
         )}
 

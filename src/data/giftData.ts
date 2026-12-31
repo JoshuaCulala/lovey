@@ -229,8 +229,8 @@ export const giftData: GiftData = {
     songTitle: 'Libu-Libong Buwan (Wedding Version)',
     artist: 'Kyle Raphael',
     albumArtUrl: '/images/song-1.jpg',
-    // Replace with your own MP3 file path (put it in /public/libu-libong-buwan.mp3) or direct audio URL:
-    audioUrl: '',
+    // Official preview clip saved in /public/libu-libong-buwan.m4a (swap with a full MP3 anytime):
+    audioUrl: '/libu-libong-buwan.m4a',
     paragraphs: [
       'My dearest,',
       'Happy New Year, my love! Sobrang saya ko na sabay nating sisimulan itong 2027—at praying ako na marami pang New Years to come para sa ating dalawa.',

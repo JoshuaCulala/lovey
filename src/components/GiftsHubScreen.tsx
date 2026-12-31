@@ -18,7 +18,7 @@ const TILES: Array<{
   { id: 'wrapped', label: 'Wrapped', hint: 'Our 2026 recap', tone: 'blue' },
   { id: 'firsts', label: 'Our Firsts', hint: 'Photo memories', tone: 'pink' },
   { id: 'bucket', label: 'Bucket List', hint: 'Next firsts', tone: 'pink' },
-  { id: 'letter', label: 'The Letter', hint: 'Song & love note', tone: 'blue' },
+  { id: 'letter', label: 'The Letter', hint: 'A note for my lovey', tone: 'blue' },
 ];
 
 function TileIcon({ id }: { id: GiftId }) {

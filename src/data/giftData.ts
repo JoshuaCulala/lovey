@@ -83,32 +83,6 @@ export interface GiftData {
   };
 }
 
-/**
- * Generates a warm vintage SVG placeholder data URI so cards look intentional
- * out of the box before you drop in your own photos. Replace any `imageUrl` or
- * `coverUrl` below with your own photo path (e.g. "/photos/first-meet.jpg").
- */
-function vintagePlaceholder(label: string, accent = '#C77492', bg = '#DCECFB'): string {
-  const safeLabel = label.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
-      <defs>
-        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="${bg}"/>
-          <stop offset="100%" stop-color="#FADCE6"/>
-        </linearGradient>
-      </defs>
-      <rect width="600" height="600" fill="url(#g)"/>
-      <rect x="28" y="28" width="544" height="544" fill="none" stroke="${accent}" stroke-opacity="0.38" stroke-width="2" stroke-dasharray="8 6"/>
-      <circle cx="300" cy="245" r="56" fill="${accent}" fill-opacity="0.18"/>
-      <path d="M300 218 L307 238 L328 245 L307 252 L300 272 L293 252 L272 245 L293 238 Z" fill="${accent}" fill-opacity="0.8"/>
-      <text x="300" y="348" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#2D4A6B">${safeLabel}</text>
-      <text x="300" y="384" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="2" fill="#2D4A6B" fill-opacity="0.65">ADD YOUR PHOTO HERE</text>
-    </svg>
-  `.trim();
-  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
-}
-
 export const giftData: GiftData = {
   year: '2027',
   partnerName: 'My Love',
@@ -160,19 +134,19 @@ export const giftData: GiftData = {
         id: 'track-1',
         title: 'Libu-Libong Buwan (Wedding Ver.)',
         artist: 'Kyle Raphael',
-        coverUrl: vintagePlaceholder('Libu-Libong Buwan', '#C77492', '#DCECFB'),
+        coverUrl: '/images/song-1.jpg',
       },
       {
         id: 'track-2',
         title: 'Tahanan',
         artist: 'Adie',
-        coverUrl: vintagePlaceholder('Tahanan', '#5A84B0', '#FCE4ED'),
+        coverUrl: '/images/song-2.jpg',
       },
       {
         id: 'track-3',
         title: 'Hangin',
         artist: 'Yno',
-        coverUrl: vintagePlaceholder('Hangin', '#D1829F', '#D2E6F8'),
+        coverUrl: '/images/song-3.jpg',
       },
     ],
   },
@@ -263,7 +237,7 @@ export const giftData: GiftData = {
     subtitle: 'i-play mo yung song habang binabasa mo ito',
     songTitle: 'Libu-Libong Buwan (Wedding Version)',
     artist: 'Kyle Raphael',
-    albumArtUrl: vintagePlaceholder('Libu-Libong Buwan', '#C77492', '#DCECFB'),
+    albumArtUrl: '/images/song-1.jpg',
     // Replace with your own MP3 file path (put it in /public/libu-libong-buwan.mp3) or direct audio URL:
     audioUrl: '',
     paragraphs: [

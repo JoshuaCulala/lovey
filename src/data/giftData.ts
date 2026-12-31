@@ -210,7 +210,7 @@ export const giftData: GiftData = {
         imageAlts: ['Our cinema selfie', 'With Mom in the cinema'],
         imagePositions: ['50% 35%', '50% 40%'],
         collageLayout: 'switch',
-        caption: 'Our very first movie and getting to share it with mowm made it even more unforgettable.',
+        caption: 'Our very first movie and getting to share it with Mowmm made it even more unforgettable.',
       },
     ],
   },

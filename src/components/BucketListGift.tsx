@@ -177,7 +177,7 @@ export function BucketListGift() {
             </svg>
           </div>
           <p className="font-[var(--font-typewriter)] text-[11.5px] italic text-[#2D4A6B]/75 leading-relaxed">
-            More firsts to plan together after New Year...
+            More firsts to plan together after New Year... 🫶
           </p>
         </motion.div>
       </div>

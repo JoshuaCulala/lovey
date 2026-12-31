@@ -212,7 +212,7 @@ export const giftData: GiftData = {
       'My lovey,',
       'Happy New Year, my love! Ang saya lang simulan ng 2027 dahil meron na akong ikaw lovey ko at praying ako na marami pang Christmas and New Years to come para sa ating dalawa.',
       'Super grateful talaga ako na nakilala kita bago pa mag-Christmas at New Year. Hindi ko inakala na bago matapos ang 2026, makikilala ko yung taong magpapagaan, magpapasaya, at magbibigay ng kulay sa bawat araw ko.',
-      'Lagi akong napapangiti kapag naaalala ko yung mga firsts natin—mula sa first meet natin, yung first jeep ride na magkatabi tayo habang parehong nahihiya, yung first holding hands na sobrang safe sa feeling, hanggang sa first arcade at first cine natin with Mowmm. Lahat yun nakatago na sa core memories ko thankyou po talaga lovey ko.',
+      'Lagi akong napapangiti kapag naaalala ko yung mga firsts natin mula sa first meet natin, yung first jeep ride na magkatabi tayo habang parehong nahihiya, yung first holding hands na sobrang safe sa feeling, hanggang sa first arcade at first cine natin with Mowmm. Lahat yun nasa core memories koo po thankyou po talaga lovey ko.',
       'Salamat sa patience mo, sa tawa mo, at sa pagiging ikaw. Kahit simpleng araw lang, nagiging espesyal basta nakasama ka.',
       'Sa bagong taon na to, excited na me gumawa pa ng maraming memories, at piliin ka araw-araw. Happy New Year ulit, more love, more firsts, more Christmas and more New Years together. Mahal na mahal kita lovey ko.',
     ],

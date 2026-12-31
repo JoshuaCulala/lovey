@@ -100,7 +100,7 @@ export const giftData: GiftData = {
 
   hub: {
     title: 'MEMORIES',
-    subtitle: 'lahat ng favorite firsts ko with you',
+    subtitle: 'Firsts ko with you',
   },
 
   wrapped: {
@@ -210,7 +210,7 @@ export const giftData: GiftData = {
         imageAlts: ['Our cinema selfie', 'With Mom in the cinema'],
         imagePositions: ['50% 35%', '50% 40%'],
         collageLayout: 'switch',
-        caption: 'Our very first movie date—and getting to share it with Mom made it even more unforgettable.',
+        caption: 'Our very first movie and getting to share it with mowm made it even more unforgettable.',
       },
     ],
   },

@@ -59,7 +59,7 @@ export function LetterPlayerGift() {
     <div className="flex-1 flex flex-col gap-4 py-1">
       {/* Header */}
       <div className="text-center">
-        <h2 className="font-[var(--font-script)] text-[1.95rem] leading-[1.08] text-[#2D4A6B]">
+        <h2 className="font-[var(--font-script)] text-[1.7rem] sm:text-[1.95rem] leading-[1.08] text-[#2D4A6B]">
           {heading}
         </h2>
         <p className="font-[var(--font-typewriter)] text-[11.5px] text-[#C77492] mt-1">
@@ -117,7 +117,7 @@ export function LetterPlayerGift() {
             whileHover={{ scale: 1.07 }}
             whileTap={{ scale: 0.92 }}
             aria-label={isPlaying ? 'Pause song' : 'Play song'}
-            className="w-11 h-11 shrink-0 rounded-full bg-white text-[#2D4A6B] flex items-center justify-center shadow-md cursor-pointer focus:outline-none hover:bg-[#FCEBF1]"
+            className="min-w-[44px] min-h-[44px] w-11 h-11 shrink-0 rounded-full bg-white text-[#2D4A6B] flex items-center justify-center shadow-md cursor-pointer focus:outline-none hover:bg-[#FCEBF1]"
           >
             {isPlaying ? (
               <Pause className="w-5 h-5 fill-current" />

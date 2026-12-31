@@ -32,14 +32,14 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
           transition={{ duration: 0.7, type: 'spring', bounce: 0.25 }}
           className="mb-1.5"
         >
-          <FloralMotif className="w-44 h-16" />
+          <FloralMotif className="w-40 sm:w-44 max-w-full h-16" />
         </motion.div>
 
         <motion.h1
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.15 }}
-          className="font-[var(--font-script)] text-[3.35rem] sm:text-[3.7rem] leading-[0.95] text-[#2D4A6B] tracking-wide drop-shadow-[0_2px_0_rgba(255,255,255,0.95)] select-none"
+          className="font-[var(--font-script)] text-[2.95rem] sm:text-[3.7rem] leading-[0.95] text-[#2D4A6B] tracking-wide drop-shadow-[0_2px_0_rgba(255,255,255,0.95)] select-none"
         >
           happy
           <br />
@@ -52,7 +52,7 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
           transition={{ duration: 0.65, delay: 0.35 }}
           className="mt-5 mb-2"
         >
-          <BotanicalDivider className="w-52 h-8" />
+          <BotanicalDivider className="w-48 sm:w-52 max-w-full h-8" />
         </motion.div>
 
         <motion.p

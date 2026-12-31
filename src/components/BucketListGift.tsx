@@ -91,26 +91,26 @@ export function BucketListGift() {
                     onClick={() => toggleStatus(item.id, 'done')}
                     aria-label={`Mark "${item.text}" as completed`}
                     aria-pressed={status === 'done'}
-                    className={`w-7 h-7 rounded-full flex items-center justify-center transition-all cursor-pointer focus:outline-none ${
+                    className={`min-w-[40px] min-h-[40px] w-10 h-10 rounded-full flex items-center justify-center transition-all cursor-pointer focus:outline-none ${
                       status === 'done'
                         ? 'bg-white text-[#2D4A6B] scale-105 shadow-sm'
                         : 'border border-white/65 text-white hover:bg-white/20'
                     }`}
                   >
-                    <Check className="w-3.5 h-3.5" strokeWidth={2.8} />
+                    <Check className="w-4 h-4" strokeWidth={2.8} />
                   </button>
                   <button
                     type="button"
                     onClick={() => toggleStatus(item.id, 'skipped')}
                     aria-label={`Mark "${item.text}" as not yet`}
                     aria-pressed={status === 'skipped'}
-                    className={`w-7 h-7 rounded-full flex items-center justify-center transition-all cursor-pointer focus:outline-none ${
+                    className={`min-w-[40px] min-h-[40px] w-10 h-10 rounded-full flex items-center justify-center transition-all cursor-pointer focus:outline-none ${
                       status === 'skipped'
                         ? 'bg-[#FADCE6] text-[#2D4A6B] scale-105 shadow-sm'
                         : 'border border-white/65 text-white hover:bg-white/20'
                     }`}
                   >
-                    <X className="w-3.5 h-3.5" strokeWidth={2.8} />
+                    <X className="w-4 h-4" strokeWidth={2.8} />
                   </button>
                 </div>
               </motion.div>

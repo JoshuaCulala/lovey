@@ -100,7 +100,7 @@ export const giftData: GiftData = {
 
   hub: {
     title: 'MEMORIES',
-    subtitle: 'Every first with you',
+    subtitle: 'Every first with you 🎀',
   },
 
   wrapped: {
@@ -125,14 +125,14 @@ export const giftData: GiftData = {
       {
         id: 'best-part',
         label: 'BEST PART OF THE DAY',
-        value: 'Being with you',
+        value: 'Being with you ❤️',
       },
     ],
     soundtrackHeading: 'OUR SOUNDTRACK OF THE YEAR 2026',
     soundtracks: [
       {
         id: 'track-1',
-        title: 'Libu-Libong Buwan (Wedding Version)',
+        title: 'Libu-Libong Buwan (Wedding Version) 🎶',
         artist: 'Kyle Raphael',
         coverUrl: '/images/song-1.jpg',
       },
@@ -196,7 +196,7 @@ export const giftData: GiftData = {
     title: 'Bucket list',
     subtitle: 'mga susunod nating firsts sa 2027',
     items: [
-      { id: 'church', text: 'First church together' },
+      { id: 'church', text: 'First church together 🕊️' },
     ],
   },
 
@@ -217,6 +217,6 @@ export const giftData: GiftData = {
       'Sa bagong taon na to, excited na me gumawa pa ng maraming memories, at piliin ka araw-araw. Happy New Year ulit, more love, more firsts, more Christmas and more New Years together. Mahal na mahal kita lovey ko.',
     ],
     signOff: 'Always yours,',
-    senderName: 'Your lovey',
+    senderName: 'Your lovey ❤️',
   },
 };

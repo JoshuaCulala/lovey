@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { giftData } from '../data/giftData';
 import { StarButton } from './StarButton';
-import { VintageFlourish } from './SparkleMark';
+import { BotanicalDivider } from './SparkleMark';
 
 interface IntroScreenProps {
   onNext: () => void;
@@ -43,7 +43,7 @@ export function IntroScreen({ onNext }: IntroScreenProps) {
           {giftData.intro.heading}
         </h2>
         <div className="flex justify-center mt-2">
-          <VintageFlourish className="w-36 h-5" />
+          <BotanicalDivider className="w-40 h-6" />
         </div>
       </motion.div>
 

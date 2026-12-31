@@ -74,7 +74,7 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
       >
         <StarButton onClick={onNext} ariaLabel="Open New Year message" />
         <span className="font-[var(--font-typewriter)] text-[11px] font-bold tracking-[0.16em] uppercase text-[#2D4A6B]/90">
-          Tap the tulip to open
+          Tap the tulip to open 🌷
         </span>
       </motion.div>
     </div>

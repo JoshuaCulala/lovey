@@ -235,7 +235,7 @@ export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps)
       >
         <p className="font-[var(--font-typewriter)] text-[11px] font-bold uppercase tracking-[0.16em] text-[#2D4A6B]/90">
           {openedGifts.length === 4
-            ? 'All 4 keepsakes opened ♥'
+            ? 'All 4 keepsakes opened ❤️'
             : `Tap any tile • ${openedGifts.length}/4 opened`}
         </p>
       </motion.div>

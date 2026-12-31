@@ -76,9 +76,9 @@ export function IntroScreen({ onNext }: IntroScreenProps) {
         transition={{ duration: 0.45, delay: 0.2 }}
         className="flex flex-col items-center gap-2.5 pt-5"
       >
-        <StarButton onClick={onNext} ariaLabel="Continue to Gifts 2027" size="md" />
+        <StarButton onClick={onNext} ariaLabel="Continue to Memories 2027" size="md" />
         <span className="font-[var(--font-typewriter)] text-[10px] uppercase tracking-[0.2em] text-[#2D4A6B]/65">
-          {isDone ? 'Unwrap your gifts' : 'Skip or continue'}
+          {isDone ? 'Open our memories' : 'Skip or continue'}
         </span>
       </motion.div>
     </div>

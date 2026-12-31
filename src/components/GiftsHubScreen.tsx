@@ -32,7 +32,7 @@ export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps)
         transition={{ duration: 0.45 }}
         className="text-center mb-5"
       >
-        <h2 className="font-[var(--font-display)] font-black text-[2.65rem] leading-none tracking-[0.06em] text-[#2D4A6B]">
+        <h2 className="font-[var(--font-display)] font-black text-[2.15rem] sm:text-[2.35rem] leading-none tracking-[0.06em] text-[#2D4A6B]">
           {giftData.hub.title}
         </h2>
         <p className="font-[var(--font-script)] italic text-[1.12rem] text-[#C77492] mt-1.5">

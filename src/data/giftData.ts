@@ -95,7 +95,7 @@ export const giftData: GiftData = {
   intro: {
     heading: 'Happy New Year, My Love!',
     message:
-      "I'm so happy na we get to start this New Year together—and hopefully, marami pang New Years to come for us. Super grateful talaga ako na nakilala kita bago pa mag-Christmas at New Year. Sa lahat ng firsts na na-share natin, ikaw talaga yung naging best plot twist at favorite blessing ko. Open mo bawat tile slowly, love. Ready na akong gumawa ng mas marami pang memories with you this 2027.",
+      "I'm so happy na we get to start this New Year together and hopefully, marami pang New Years to come for us. Super grateful talaga ako na nakilala kita before Christmas and New Year. Sa lahat ng firsts na na-share natin, ikaw talaga yung naging best plot twist at favorite blessing ko. Open mo bawat tile slowly, love. Ready na akong gumawa ng more memories with you this 2027.",
   },
 
   hub: {

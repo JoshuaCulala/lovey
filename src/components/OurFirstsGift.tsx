@@ -70,10 +70,10 @@ export function OurFirstsGift() {
               onDragEnd={handleDragEnd}
               className="cursor-grab active:cursor-grabbing select-none"
             >
-              {/* Photo frame — uses object-contain fallback via lightbox & tuned focal points */}
-              <div className="relative aspect-[4/3.6] w-full rounded-xl overflow-hidden bg-[#1F2D3D]/12 border-2 border-white shadow-inner">
+              {/* Photo frame — edge-to-edge cover framing */}
+              <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-inner">
                 {hasMultiple && !isSwitchLayout ? (
-                  <div className="grid grid-cols-2 gap-1 w-full h-full bg-white p-0.5">
+                  <div className="grid grid-cols-2 gap-0.5 w-full h-full">
                     {current.imageUrls.slice(0, 2).map((url, photoIdx) => {
                       const alt =
                         current.imageAlts?.[photoIdx] || `${current.title} photo ${photoIdx + 1}`;
@@ -86,16 +86,13 @@ export function OurFirstsGift() {
                             openLightbox(url, alt);
                           }}
                           aria-label={`View full photo: ${alt}`}
-                          className="relative w-full h-full overflow-hidden rounded-[0.45rem] cursor-zoom-in focus:outline-none group"
+                          className="relative w-full h-full overflow-hidden cursor-zoom-in focus:outline-none group"
                         >
                           <SafeImage
                             src={url}
                             alt={alt}
                             fallbackLabel={alt}
-                            className="w-full h-full object-cover pointer-events-none transition-transform duration-300 group-hover:scale-[1.03]"
-                            style={{
-                              objectPosition: current.imagePositions?.[photoIdx] || '50% 45%',
-                            }}
+                            className="w-full h-full object-cover object-center pointer-events-none transition-transform duration-300 group-hover:scale-[1.03]"
                           />
                         </button>
                       );
@@ -111,13 +108,13 @@ export function OurFirstsGift() {
                       openLightbox(src, alt);
                     }}
                     aria-label={`View full photo: ${current.title}`}
-                    className="relative w-full h-full block cursor-zoom-in focus:outline-none bg-[#EBF3FB]"
+                    className="relative w-full h-full block cursor-zoom-in focus:outline-none"
                   >
                     <SafeImage
                       src={current.imageUrls[activeSubIndex]}
                       alt={current.imageAlts?.[activeSubIndex] || current.title}
                       fallbackLabel={current.imageAlts?.[activeSubIndex] || current.title}
-                      className="w-full h-full object-contain pointer-events-none"
+                      className="w-full h-full object-cover object-center pointer-events-none"
                     />
                   </button>
                 )}

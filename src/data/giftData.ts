@@ -134,24 +134,24 @@ export const giftData: GiftData = {
     subtitle: 'A Little Recap of Our Year Together',
     stats: [
       {
-        id: 'duration',
-        label: 'BEEN TOGETHER FOR',
-        value: '__ months',
+        id: 'plot-twist',
+        label: 'PLOT TWIST OF 2026',
+        value: 'Meeting you in December',
+      },
+      {
+        id: 'how-it-started',
+        label: 'HOW IT STARTED',
+        value: 'Organic encounter at a concert',
       },
       {
         id: 'memorable-first',
         label: 'MOST MEMORABLE FIRST',
-        value: 'First Jeep Ride Together',
+        value: 'First Cine with Mom',
       },
       {
-        id: 'phrase',
-        label: 'WORD / PHRASE OF THE YEAR',
-        value: '"cutieeeee"',
-      },
-      {
-        id: 'comfort-date',
-        label: 'OUR COMFORT DATE',
-        value: 'Arcade & Cine',
+        id: 'best-part',
+        label: 'BEST PART OF THE DAY',
+        value: 'Being with you',
       },
     ],
     soundtrackHeading: 'OUR TOP THREE SOUNDTRACK OF THE YEAR 2026',

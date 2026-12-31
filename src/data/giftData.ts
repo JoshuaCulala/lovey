@@ -229,7 +229,7 @@ export const giftData: GiftData = {
     songTitle: 'Libu-Libong Buwan (Wedding Version)',
     artist: 'Kyle Raphael',
     albumArtUrl: '/images/song-1.jpg',
-    // Official preview clip saved in /public/libu-libong-buwan.m4a (swap with a full MP3 anytime):
+    // Full song stored in /public/libu-libong-buwan.m4a
     audioUrl: '/libu-libong-buwan.m4a',
     paragraphs: [
       'My dearest,',

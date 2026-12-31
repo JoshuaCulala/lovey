@@ -100,7 +100,7 @@ export const giftData: GiftData = {
 
   hub: {
     title: 'MEMORIES',
-    subtitle: 'Firsts ko with you',
+    subtitle: 'Every first with you',
   },
 
   wrapped: {

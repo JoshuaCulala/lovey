@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { giftData } from '../data/giftData';
-import { SparkleBurst, VintageFlourish } from './SparkleMark';
+import { BotanicalDivider, FloralMotif } from './SparkleMark';
 import { StarButton } from './StarButton';
 
 interface SplashScreenProps {
@@ -27,12 +27,12 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
       {/* Center vintage script title */}
       <div className="flex flex-col items-center my-auto px-2">
         <motion.div
-          initial={{ scale: 0.5, opacity: 0, rotate: -15 }}
-          animate={{ scale: 1, opacity: 1, rotate: 0 }}
-          transition={{ duration: 0.7, type: 'spring', bounce: 0.35 }}
-          className="mb-3"
+          initial={{ scale: 0.78, opacity: 0, y: 6 }}
+          animate={{ scale: 1, opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, type: 'spring', bounce: 0.25 }}
+          className="mb-1.5"
         >
-          <SparkleBurst className="w-11 h-11" />
+          <FloralMotif className="w-44 h-16" />
         </motion.div>
 
         <motion.h1
@@ -52,7 +52,7 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
           transition={{ duration: 0.65, delay: 0.35 }}
           className="mt-5 mb-2"
         >
-          <VintageFlourish className="w-48 h-7" />
+          <BotanicalDivider className="w-52 h-8" />
         </motion.div>
 
         <motion.p

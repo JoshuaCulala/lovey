@@ -187,7 +187,7 @@ export const giftData: GiftData = {
         imageAlts: ['Basketball shootout', 'Champs Crane claw machine'],
         imagePositions: ['50% 58%', '40% 35%'],
         collageLayout: 'row',
-        caption: 'From shooting hoops to trying our luck at the Champs Crane claw machine—pure laughter the whole time.',
+        caption: 'Just us at the arcade having fun time together.',
       },
       {
         id: 'first-cine',
@@ -213,7 +213,7 @@ export const giftData: GiftData = {
   },
 
   letter: {
-    heading: 'Happy New Year, My Love!',
+    heading: 'Happy New Year, My Lovey!',
     subtitle: 'i-play mo yung song po lovey bago basahin po hehe',
     songTitle: 'Libu-Libong Buwan (Wedding Version)',
     artist: 'Kyle Raphael',

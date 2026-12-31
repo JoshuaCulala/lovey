@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Sparkles, X } from 'lucide-react';
+import { Check, X } from 'lucide-react';
 import { giftData } from '../data/giftData';
 
 type ItemStatus = 'done' | 'skipped' | null;
@@ -126,7 +126,55 @@ export function BucketListGift() {
           className="flex flex-col items-center justify-center text-center py-7 px-5 rounded-2xl border border-dashed border-[#D98DA8]/50 bg-[#FCEBF1]/40 mt-2"
         >
           <div className="w-8 h-8 rounded-full bg-white/85 flex items-center justify-center mb-2.5 shadow-sm">
-            <Sparkles className="w-4 h-4 text-[#C77492]" />
+            {/* Minimal thin-line tulip-heart SVG icon */}
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              className="w-4.5 h-4.5"
+              aria-hidden="true"
+            >
+              {/* Heart shaped like a blooming tulip */}
+              <path
+                d="M12 13.4C9.2 11.7 6.8 9.6 6.8 7.1C6.8 5.4 8 4.2 9.5 4.2C10.5 4.2 11.4 4.7 12 5.6C12.6 4.7 13.5 4.2 14.5 4.2C16 4.2 17.2 5.4 17.2 7.1C17.2 9.6 14.8 11.7 12 13.4Z"
+                stroke="#C77492"
+                strokeWidth="1.4"
+                strokeLinejoin="round"
+                fill="#FADCE6"
+                fillOpacity="0.6"
+              />
+              {/* Fine center petal fold */}
+              <path
+                d="M12 5.8C11.4 7.7 11.4 9.8 12 12.8"
+                stroke="#C77492"
+                strokeWidth="1.1"
+                strokeLinecap="round"
+                strokeOpacity="0.65"
+              />
+              {/* Delicate stem */}
+              <path
+                d="M12 13.4V20.2"
+                stroke="#C77492"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+              />
+              {/* Two delicate base leaves */}
+              <path
+                d="M12 19.6C9.6 19.5 7.9 18.1 7.4 16.2C9.6 16.2 11.2 17.3 12 19.6Z"
+                stroke="#C77492"
+                strokeWidth="1.2"
+                strokeLinejoin="round"
+                fill="#FADCE6"
+                fillOpacity="0.4"
+              />
+              <path
+                d="M12 19.6C14.4 19.5 16.1 18.1 16.6 16.2C14.4 16.2 12.8 17.3 12 19.6Z"
+                stroke="#C77492"
+                strokeWidth="1.2"
+                strokeLinejoin="round"
+                fill="#FADCE6"
+                fillOpacity="0.4"
+              />
+            </svg>
           </div>
           <p className="font-[var(--font-typewriter)] text-[11.5px] italic text-[#2D4A6B]/75 leading-relaxed">
             More firsts to plan together after New Year...

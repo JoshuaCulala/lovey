@@ -132,7 +132,7 @@ export const giftData: GiftData = {
     soundtracks: [
       {
         id: 'track-1',
-        title: 'Libu-Libong Buwan (Wedding Ver.)',
+        title: 'Libu-Libong Buwan (Wedding Version)',
         artist: 'Kyle Raphael',
         coverUrl: '/images/song-1.jpg',
       },

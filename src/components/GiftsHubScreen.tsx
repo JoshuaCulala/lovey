@@ -11,16 +11,141 @@ interface GiftsHubScreenProps {
 
 const TILES: Array<{
   id: GiftId;
-  digit: string;
   label: string;
   hint: string;
   tone: 'blue' | 'pink';
 }> = [
-  { id: 'wrapped', digit: '2', label: 'Wrapped', hint: 'Our 2026 recap', tone: 'blue' },
-  { id: 'firsts', digit: '0', label: 'Our Firsts', hint: 'Photo memories', tone: 'pink' },
-  { id: 'bucket', digit: '2', label: 'Bucket List', hint: 'Next firsts', tone: 'pink' },
-  { id: 'letter', digit: '7', label: 'The Letter', hint: 'Song & love note', tone: 'blue' },
+  { id: 'wrapped', label: 'Wrapped', hint: 'Our 2026 recap', tone: 'blue' },
+  { id: 'firsts', label: 'Our Firsts', hint: 'Photo memories', tone: 'pink' },
+  { id: 'bucket', label: 'Bucket List', hint: 'Next firsts', tone: 'pink' },
+  { id: 'letter', label: 'The Letter', hint: 'Song & love note', tone: 'blue' },
 ];
+
+function TileIcon({ id }: { id: GiftId }) {
+  const baseProps = {
+    viewBox: '0 0 36 36',
+    fill: 'none',
+    className: 'w-11 h-11 mb-2.5 drop-shadow-[0_1px_0_rgba(0,0,0,0.06)]',
+    'aria-hidden': true as const,
+  };
+
+  if (id === 'wrapped') {
+    // Minimal vinyl record / music disc line-art icon
+    return (
+      <svg {...baseProps}>
+        <circle cx="18" cy="18" r="12.5" stroke="currentColor" strokeWidth="1.6" />
+        <circle cx="18" cy="18" r="4.2" stroke="currentColor" strokeWidth="1.4" />
+        <circle cx="18" cy="18" r="1.2" fill="currentColor" />
+        <path
+          d="M11 13.5C12.3 11.4 14.5 9.9 17 9.6"
+          stroke="currentColor"
+          strokeWidth="1.3"
+          strokeLinecap="round"
+          strokeOpacity="0.8"
+        />
+        <path
+          d="M25 22.5C23.7 24.6 21.5 26.1 19 26.4"
+          stroke="currentColor"
+          strokeWidth="1.3"
+          strokeLinecap="round"
+          strokeOpacity="0.8"
+        />
+      </svg>
+    );
+  }
+
+  if (id === 'firsts') {
+    // Minimal camera / polaroid line-art icon
+    return (
+      <svg {...baseProps}>
+        <rect
+          x="6.5"
+          y="10.5"
+          width="23"
+          height="17"
+          rx="3.2"
+          stroke="currentColor"
+          strokeWidth="1.6"
+        />
+        <path
+          d="M13 10.5L14.8 7.5H21.2L23 10.5"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinejoin="round"
+        />
+        <circle cx="18" cy="19" r="4.8" stroke="currentColor" strokeWidth="1.5" />
+        <circle cx="25.2" cy="14.6" r="1.1" fill="currentColor" />
+      </svg>
+    );
+  }
+
+  if (id === 'bucket') {
+    // Minimal tulip line-art icon
+    return (
+      <svg {...baseProps}>
+        <path
+          d="M18 19.5C13.6 19.5 11 16.5 11 12.2C11 9.9 11.7 8.1 12.6 7C14.1 7.6 15.5 8.8 16.3 10.2C16.8 8.5 17.4 7.1 18 6.1C18.6 7.1 19.2 8.5 19.7 10.2C20.5 8.8 21.9 7.6 23.4 7C24.3 8.1 25 9.9 25 12.2C25 16.5 22.4 19.5 18 19.5Z"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M18 19.5V29.5"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+        />
+        <path
+          d="M18 28.4C14.6 28.2 12.2 26.2 11.6 23.6C14.6 23.5 16.9 25.1 18 28.4Z"
+          stroke="currentColor"
+          strokeWidth="1.4"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M18 28.4C21.4 28.2 23.8 26.2 24.4 23.6C21.4 23.5 19.1 25.1 18 28.4Z"
+          stroke="currentColor"
+          strokeWidth="1.4"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  // 'letter' — minimal envelope with heart line-art icon
+  return (
+    <svg {...baseProps}>
+      <rect
+        x="6"
+        y="9.5"
+        width="24"
+        height="17"
+        rx="2.8"
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+      <path
+        d="M6.8 11.2L15.2 18.1"
+        stroke="currentColor"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+      />
+      <path
+        d="M29.2 11.2L20.8 18.1"
+        stroke="currentColor"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+      />
+      <path
+        d="M18 22.8C18 22.8 14.3 20.1 14.3 17.5C14.3 16.1 15.3 15.1 16.5 15.1C17.2 15.1 17.7 15.5 18 16.1C18.3 15.5 18.8 15.1 19.5 15.1C20.7 15.1 21.7 16.1 21.7 17.5C21.7 20.1 18 22.8 18 22.8Z"
+        stroke="currentColor"
+        strokeWidth="1.3"
+        strokeLinejoin="round"
+        fill="currentColor"
+        fillOpacity="0.22"
+      />
+    </svg>
+  );
+}
 
 export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps) {
   return (
@@ -40,7 +165,7 @@ export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps)
         </p>
       </motion.div>
 
-      {/* 2x2 Tile Grid forming "2" "0" "2" "7" in pastel blue & light pink */}
+      {/* 2x2 Tile Grid with cohesive thin-line icons */}
       <div className="grid grid-cols-2 gap-3.5 my-auto">
         {TILES.map((tile, index) => {
           const isOpened = openedGifts.includes(tile.id);
@@ -86,16 +211,14 @@ export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps)
                 </span>
               )}
 
-              {/* Big bold digit */}
-              <span className="font-[var(--font-display)] font-black text-[3.8rem] leading-none tracking-tight drop-shadow-[0_2px_0_rgba(0,0,0,0.08)]">
-                {tile.digit}
-              </span>
+              {/* Thin-line motif icon */}
+              <TileIcon id={tile.id} />
 
-              {/* Subtle label underneath */}
-              <span className="font-[var(--font-typewriter)] text-[10.5px] font-bold uppercase tracking-[0.14em] opacity-95 mt-1">
+              {/* Tile label & clearer subtitle */}
+              <span className="font-[var(--font-typewriter)] text-[11px] font-bold uppercase tracking-[0.13em] leading-tight">
                 {tile.label}
               </span>
-              <span className="font-[var(--font-typewriter)] text-[9.5px] opacity-80 mt-0.5 leading-tight">
+              <span className="font-[var(--font-typewriter)] text-[10.5px] font-medium opacity-95 mt-1 leading-tight">
                 {tile.hint}
               </span>
             </motion.button>
@@ -110,7 +233,7 @@ export function GiftsHubScreen({ openedGifts, onOpenGift }: GiftsHubScreenProps)
         transition={{ delay: 0.4 }}
         className="text-center pt-5"
       >
-        <p className="font-[var(--font-typewriter)] text-[11px] uppercase tracking-[0.18em] text-[#2D4A6B]/65">
+        <p className="font-[var(--font-typewriter)] text-[11px] font-bold uppercase tracking-[0.16em] text-[#2D4A6B]/90">
           {openedGifts.length === 4
             ? 'All 4 keepsakes opened ♥'
             : `Tap any tile • ${openedGifts.length}/4 opened`}

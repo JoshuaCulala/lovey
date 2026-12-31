@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
+import { Volume2, VolumeX } from 'lucide-react';
 import { KeepsakeCard } from './components/KeepsakeCard';
 import { SplashScreen } from './components/SplashScreen';
 import { IntroScreen } from './components/IntroScreen';
@@ -8,6 +9,7 @@ import { WrappedGift } from './components/WrappedGift';
 import { OurFirstsGift } from './components/OurFirstsGift';
 import { BucketListGift } from './components/BucketListGift';
 import { LetterPlayerGift } from './components/LetterPlayerGift';
+import { giftData } from './data/giftData';
 
 type Screen = 'splash' | 'intro' | 'hub' | GiftId;
 
@@ -37,6 +39,9 @@ function loadOpenedGifts(): GiftId[] {
 export default function App() {
   const [screen, setScreen] = useState<Screen>('splash');
   const [openedGifts, setOpenedGifts] = useState<GiftId[]>(loadOpenedGifts);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const [hasStartedAudio, setHasStartedAudio] = useState(false);
+  const [isMuted, setIsMuted] = useState(false);
 
   useEffect(() => {
     try {
@@ -45,6 +50,32 @@ export default function App() {
       // Ignore storage errors
     }
   }, [openedGifts]);
+
+  const handleStartFromSplash = () => {
+    const el = audioRef.current;
+    if (el && giftData.letter.audioUrl) {
+      el.muted = false;
+      setIsMuted(false);
+      el.play()
+        .then(() => setHasStartedAudio(true))
+        .catch(() => setHasStartedAudio(true));
+    }
+    setScreen('intro');
+  };
+
+  const handleToggleMute = () => {
+    const el = audioRef.current;
+    if (!el || !giftData.letter.audioUrl) return;
+
+    if (isMuted || el.paused) {
+      el.muted = false;
+      setIsMuted(false);
+      el.play().catch(() => {});
+    } else {
+      el.muted = true;
+      setIsMuted(true);
+    }
+  };
 
   const handleOpenGift = (id: GiftId) => {
     setOpenedGifts((prev) => (prev.includes(id) ? prev : [...prev, id]));
@@ -59,6 +90,43 @@ export default function App() {
 
   return (
     <div className="pastel-canvas safe-viewport min-h-[100dvh] w-full overflow-x-hidden flex items-center justify-center">
+      {/* Global background music — loops seamlessly across all screens */}
+      {giftData.letter.audioUrl && (
+        <audio
+          ref={audioRef}
+          src={giftData.letter.audioUrl}
+          preload="auto"
+          loop
+        />
+      )}
+
+      {/* Subtle floating mute/unmute toggle once music starts */}
+      <AnimatePresence>
+        {hasStartedAudio && giftData.letter.audioUrl && (
+          <motion.button
+            type="button"
+            initial={{ opacity: 0, scale: 0.85 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.85 }}
+            whileHover={{ scale: 1.07 }}
+            whileTap={{ scale: 0.92 }}
+            onClick={handleToggleMute}
+            aria-label={isMuted ? 'Unmute background music' : 'Mute background music'}
+            style={{
+              top: 'max(0.85rem, env(safe-area-inset-top))',
+              right: 'max(0.85rem, env(safe-area-inset-right))',
+            }}
+            className="fixed z-40 min-w-[40px] min-h-[40px] w-10 h-10 rounded-full bg-white/80 backdrop-blur-md border border-[#7FB1DC]/45 text-[#2D4A6B] flex items-center justify-center shadow-[0_6px_16px_rgba(45,74,107,0.14)] cursor-pointer focus:outline-none hover:bg-[#FCEBF1]"
+          >
+            {isMuted ? (
+              <VolumeX className="w-4 h-4 text-[#C77492]" strokeWidth={2.3} />
+            ) : (
+              <Volume2 className="w-4 h-4 text-[#2D4A6B]" strokeWidth={2.3} />
+            )}
+          </motion.button>
+        )}
+      </AnimatePresence>
+
       {/* Low-opacity noise texture overlay */}
       <div className="noise-overlay pointer-events-none fixed inset-0 opacity-[0.1]" />
 
@@ -96,7 +164,7 @@ export default function App() {
               onBack={() => setScreen('hub')}
             >
               {screen === 'splash' && (
-                <SplashScreen onNext={() => setScreen('intro')} />
+                <SplashScreen onNext={handleStartFromSplash} />
               )}
               {screen === 'intro' && (
                 <IntroScreen onNext={() => setScreen('hub')} />

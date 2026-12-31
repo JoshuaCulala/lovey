@@ -14,7 +14,7 @@ export function KeepsakeCard({
   children,
   showBack = false,
   onBack,
-  backLabel = 'Back to Gifts',
+  backLabel = 'Back to Memories',
   className = '',
 }: KeepsakeCardProps) {
   return (
@@ -45,7 +45,7 @@ export function KeepsakeCard({
                 <ArrowLeft className="w-4 h-4" strokeWidth={2.5} />
               </span>
               <span className="font-[var(--font-typewriter)] text-[11px] font-bold uppercase tracking-[0.14em] text-[#2D4A6B]/85 group-hover:text-[#C77492]">
-                Gifts
+                Memories
               </span>
             </motion.button>
           </div>

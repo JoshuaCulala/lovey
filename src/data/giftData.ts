@@ -99,7 +99,7 @@ export const giftData: GiftData = {
   },
 
   hub: {
-    title: 'GIFTS',
+    title: 'MEMORIES',
     subtitle: 'lahat ng favorite firsts ko with you',
   },
 

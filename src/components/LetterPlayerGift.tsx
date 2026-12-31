@@ -73,6 +73,7 @@ export function LetterPlayerGift() {
           ref={audioRef}
           src={audioUrl}
           preload="metadata"
+          loop
           onEnded={() => setIsPlaying(false)}
         />
       )}

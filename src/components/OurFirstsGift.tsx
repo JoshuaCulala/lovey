@@ -135,9 +135,9 @@ export function OurFirstsGift() {
                     );
                   }}
                   aria-label="Open full photo"
-                  className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-[#2D4A6B]/75 text-white flex items-center justify-center shadow-sm hover:bg-[#2D4A6B] cursor-pointer focus:outline-none"
+                  className="absolute top-2 right-2 min-w-[40px] min-h-[40px] w-10 h-10 rounded-full bg-[#2D4A6B]/75 text-white flex items-center justify-center shadow-sm hover:bg-[#2D4A6B] cursor-pointer focus:outline-none"
                 >
-                  <Expand className="w-3.5 h-3.5" />
+                  <Expand className="w-4 h-4" />
                 </button>
 
                 {/* Photo switcher pills for wide multi-photo slides (e.g. FIRST #5 with Mom) */}
@@ -201,7 +201,7 @@ export function OurFirstsGift() {
             whileHover={{ scale: 1.08 }}
             whileTap={{ scale: 0.9 }}
             aria-label="Previous milestone"
-            className="w-9 h-9 rounded-full bg-[#4B76A2] text-white flex items-center justify-center shadow-sm cursor-pointer focus:outline-none hover:bg-[#3C618A]"
+            className="min-w-[40px] min-h-[40px] w-10 h-10 rounded-full bg-[#4B76A2] text-white flex items-center justify-center shadow-sm cursor-pointer focus:outline-none hover:bg-[#3C618A]"
           >
             <ChevronLeft className="w-5 h-5" />
           </motion.button>
@@ -229,7 +229,7 @@ export function OurFirstsGift() {
             whileHover={{ scale: 1.08 }}
             whileTap={{ scale: 0.9 }}
             aria-label="Next milestone"
-            className="w-9 h-9 rounded-full bg-[#D98DA8] text-white flex items-center justify-center shadow-sm cursor-pointer focus:outline-none hover:bg-[#C77492]"
+            className="min-w-[40px] min-h-[40px] w-10 h-10 rounded-full bg-[#D98DA8] text-white flex items-center justify-center shadow-sm cursor-pointer focus:outline-none hover:bg-[#C77492]"
           >
             <ChevronRight className="w-5 h-5" />
           </motion.button>
@@ -264,7 +264,7 @@ export function OurFirstsGift() {
                 type="button"
                 onClick={() => setLightbox(null)}
                 aria-label="Close full photo"
-                className="absolute -top-3 -right-3 z-10 w-9 h-9 rounded-full bg-white text-[#2D4A6B] flex items-center justify-center shadow-lg cursor-pointer hover:bg-[#FCEBF1]"
+                className="absolute -top-3 -right-3 z-10 min-w-[40px] min-h-[40px] w-10 h-10 rounded-full bg-white text-[#2D4A6B] flex items-center justify-center shadow-lg cursor-pointer hover:bg-[#FCEBF1]"
               >
                 <X className="w-5 h-5" />
               </button>

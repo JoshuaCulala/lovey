@@ -58,7 +58,7 @@ export default function App() {
     screen === 'letter';
 
   return (
-    <div className="pastel-canvas min-h-[100dvh] w-full overflow-x-hidden flex items-center justify-center px-4 py-6 sm:py-10">
+    <div className="pastel-canvas safe-viewport min-h-[100dvh] w-full overflow-x-hidden flex items-center justify-center">
       {/* Low-opacity noise texture overlay */}
       <div className="noise-overlay pointer-events-none fixed inset-0 opacity-[0.1]" />
 

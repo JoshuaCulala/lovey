@@ -44,8 +44,8 @@ export function WrappedGift() {
               </div>
 
               {/* Soft body */}
-              <div className="flex-1 flex items-center justify-center p-3 text-center min-h-[78px]">
-                <span className="font-[var(--font-typewriter)] font-bold text-[12.5px] leading-snug text-[#2D4A6B]">
+              <div className="flex-1 flex items-center justify-center p-2.5 sm:p-3 text-center min-h-[74px] sm:min-h-[78px]">
+                <span className="font-[var(--font-typewriter)] font-bold text-[11.5px] sm:text-[12.5px] leading-snug text-[#2D4A6B]">
                   {stat.value}
                 </span>
               </div>
@@ -68,7 +68,7 @@ export function WrappedGift() {
           </span>
         </div>
 
-        <div className="grid grid-cols-3 gap-2.5 p-3">
+        <div className="grid grid-cols-3 gap-2 sm:gap-2.5 p-2.5 sm:p-3">
           {soundtracks.map((track, idx) => (
             <div key={track.id} className="flex flex-col items-center text-center">
               <div className="relative w-full aspect-square rounded-xl overflow-hidden border border-[#7FB1DC]/40 bg-[#DCECFB] shadow-sm mb-2">

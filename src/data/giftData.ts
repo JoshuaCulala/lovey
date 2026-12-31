@@ -219,16 +219,7 @@ export const giftData: GiftData = {
     title: 'Bucket list',
     subtitle: 'mga susunod nating firsts sa 2027',
     items: [
-      { id: 'trip', text: 'First out-of-town trip natin' },
-      { id: 'concert', text: 'First concert together' },
-      { id: 'beach', text: 'First beach sunset watching' },
-      { id: 'cooking', text: 'First homemade dinner date' },
-      { id: 'picnic', text: 'First golden hour picnic' },
-      { id: 'karaoke', text: 'First late-night karaoke duet' },
-      { id: 'rain', text: 'First coffee date habang umuulan' },
-      { id: 'stargaze', text: 'First stargazing night' },
-      { id: 'museum', text: 'First museum or gallery date' },
-      { id: 'newyear-2028', text: 'Salubungin ulit ang next New Year together' },
+      { id: 'church', text: 'First church together' },
     ],
   },
 

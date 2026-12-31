@@ -7,8 +7,8 @@ interface StarButtonProps {
 }
 
 export function StarButton({ onClick, ariaLabel, size = 'lg' }: StarButtonProps) {
-  const dimensions = size === 'lg' ? 'w-14 h-14' : 'w-12 h-12';
-  const iconSize = size === 'lg' ? 'w-7 h-7' : 'w-6 h-6';
+  const dimensions = size === 'lg' ? 'w-16 h-16' : 'w-12 h-12';
+  const iconSize = size === 'lg' ? 'w-8 h-8' : 'w-6 h-6';
 
   return (
     <motion.button
@@ -18,7 +18,7 @@ export function StarButton({ onClick, ariaLabel, size = 'lg' }: StarButtonProps)
       whileHover={{ scale: 1.09, rotate: 6 }}
       whileTap={{ scale: 0.92, rotate: -4 }}
       transition={{ type: 'spring', stiffness: 420, damping: 20 }}
-      className={`${dimensions} relative rounded-full bg-gradient-to-br from-[#4E76A1] to-[#D98DA8] text-white flex items-center justify-center shadow-[0_8px_20px_rgba(60,97,138,0.28)] ring-2 ring-white ring-offset-2 ring-offset-[#F7D4E0]/70 cursor-pointer select-none focus:outline-none focus-visible:ring-[#3C618A]`}
+      className={`${dimensions} tulip-breathe relative rounded-full bg-gradient-to-br from-[#4E76A1] to-[#D98DA8] text-white flex items-center justify-center shadow-[0_8px_20px_rgba(60,97,138,0.28)] ring-2 ring-white ring-offset-2 ring-offset-[#F7D4E0]/70 cursor-pointer select-none focus:outline-none focus-visible:ring-[#3C618A]`}
     >
       {/* Minimalist tulip SVG icon */}
       <svg

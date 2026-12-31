@@ -59,9 +59,9 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.5 }}
-          className="font-[var(--font-display)] font-black text-sm tracking-[0.35em] text-[#C77492] mt-1"
+          className="font-[var(--font-display)] font-black text-[11.5px] sm:text-xs tracking-[0.26em] text-[#C77492] mt-1"
         >
-          {giftData.year}
+          DEC 2026 — 2027
         </motion.p>
       </div>
 
@@ -73,7 +73,7 @@ export function SplashScreen({ onNext }: SplashScreenProps) {
         className="flex flex-col items-center gap-3 pt-4"
       >
         <StarButton onClick={onNext} ariaLabel="Open New Year message" />
-        <span className="font-[var(--font-typewriter)] text-[11px] tracking-[0.16em] uppercase text-[#2D4A6B]/65">
+        <span className="font-[var(--font-typewriter)] text-[11px] font-bold tracking-[0.16em] uppercase text-[#2D4A6B]/90">
           Tap the tulip to open
         </span>
       </motion.div>

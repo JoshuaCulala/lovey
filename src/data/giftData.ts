@@ -233,11 +233,11 @@ export const giftData: GiftData = {
     audioUrl: '/libu-libong-buwan.m4a',
     paragraphs: [
       'My dearest,',
-      'Happy New Year, my love! Sobrang saya ko na sabay nating sisimulan itong 2027—at praying ako na marami pang New Years to come para sa ating dalawa.',
+      'Happy New Year, my love! Ang saya lang simulan ng 2027 dahil meron na akong ikaw lovey ko at praying ako na marami pang Christmas and New Years to come para sa ating dalawa.',
       'Super grateful talaga ako na nakilala kita bago pa mag-Christmas at New Year. Hindi ko inakala na bago matapos ang 2026, makikilala ko yung taong magpapagaan, magpapasaya, at magbibigay ng kulay sa bawat araw ko.',
       'Lagi akong napapangiti kapag naaalala ko yung mga firsts natin—mula sa first meet natin, yung first jeep ride na magkatabi tayo habang parehong nahihiya, yung first holding hands na sobrang safe sa feeling, hanggang sa first arcade at first cine natin with Mom. Lahat yun nakatago na sa core memories ko.',
       'Salamat sa patience mo, sa tawa mo, at sa pagiging ikaw. Kahit simpleng araw lang, nagiging espesyal basta ikaw ang kasama ko.',
-      'Sa bagong taon na ito, mas excited akong gumawa pa ng maraming memories, tuparin yung bucket list natin, at piliin ka araw-araw. Happy New Year ulit, love—here’s to us, to more firsts, and to more New Years together. Mahal na mahal kita.',
+      'Sa bagong taon na to, mas excited akong gumawa pa ng maraming memories, at piliin ka araw-araw. Happy New Year ulit, more love, more firsts, more Christmas and more New Years together. Mahal na mahal kita.',
     ],
     signOff: 'Always yours,',
     senderName: 'Your Favorite Person',

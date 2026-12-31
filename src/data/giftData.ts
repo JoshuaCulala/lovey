@@ -240,6 +240,6 @@ export const giftData: GiftData = {
       'Sa bagong taon na to, mas excited akong gumawa pa ng maraming memories, at piliin ka araw-araw. Happy New Year ulit, more love, more firsts, more Christmas and more New Years together. Mahal na mahal kita.',
     ],
     signOff: 'Always yours,',
-    senderName: 'Your Favorite Person',
+    senderName: 'Your lovey',
   },
 };

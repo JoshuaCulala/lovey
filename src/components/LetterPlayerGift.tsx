@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Music2, Pause, Play } from 'lucide-react';
 import { giftData } from '../data/giftData';
 import { SafeImage } from './SafeImage';
-import { VintageFlourish } from './SparkleMark';
+import { BotanicalDivider } from './SparkleMark';
 
 export function LetterPlayerGift() {
   const {
@@ -165,7 +165,7 @@ export function LetterPlayerGift() {
         </div>
 
         <div className="flex justify-center mt-3">
-          <VintageFlourish className="w-32 h-5 opacity-80" />
+          <BotanicalDivider className="w-36 h-6 opacity-85" />
         </div>
       </div>
     </div>
